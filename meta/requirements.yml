@@ -1,5 +1,12 @@
 ---
+# Installed from git at fixed commits rather than through Ansible Galaxy.
+# v3.3.0
 - name: andrewrothstein.git
-  version: v3.2.11
+  src: https://github.com/andrewrothstein/ansible-git.git
+  scm: git
+  version: e51f54ef3cb492d97f26931092b2561afcd345f6
+# 2.2.0
 - name: andrewrothstein.gcc_toolbox
-  version: 2.1.0
+  src: https://github.com/andrewrothstein/ansible-gcc_toolbox.git
+  scm: git
+  version: f60492dd02f6ff9b408390eace3c01ee6343ec0a
